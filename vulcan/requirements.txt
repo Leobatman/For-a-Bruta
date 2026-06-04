@@ -1,0 +1,27 @@
+# Core
+pydantic>=2.0.0
+colorama
+requests
+paramiko
+passlib
+aiohttp
+asyncssh
+rich
+
+# Database
+sqlalchemy>=2.0.0
+alembic
+psycopg2-binary
+
+# API
+fastapi
+uvicorn
+
+# Testing & Quality
+pytest
+pytest-asyncio
+pytest-cov
+black
+ruff
+bandit
+pre-commit

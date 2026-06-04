@@ -6,7 +6,7 @@
 ██║███╗██║██║╚██╗██║██╔══╝  ╚════██║╚════██║       ██║   ██╔══╝  ╚════██║   ██║   ╚════██║
 ╚███╔███╔╝██║ ╚████║███████╗███████║███████║       ██║   ███████╗███████║   ██║   ███████║
  ╚══╝╚══╝ ╚═╝  ╚═══╝╚══════╝╚══════╝╚══════╝       ╚═╝   ╚══════╝╚══════╝   ╚═╝   ╚══════╝
-                                                                                          
+                                                                   
 SUPER FERRAMENTA BRUTE FORCE - CYBERSECURITY PROFISSIONAL
 Desenvolvido por: Leonardo Pereira | Ethical Hacker
 Versão: 3.0 | Codinome: "Cyberghost"
@@ -80,7 +80,7 @@ class SuperBruteForceProfessional:
 {Fore.RED}║{Fore.YELLOW} ╚██████╔╝╚██████╔╝███████╗██║  ██║╚██████╗██║ ╚████║{Fore.CYAN}    ██║   ╚██████╔╝██║  ██║╚██████╔╝{Fore.RED} ║
 {Fore.RED}║{Fore.YELLOW}  ╚═════╝  ╚═════╝ ╚══════╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═══╝{Fore.CYAN}    ╚═╝    ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ {Fore.RED}║
 {Fore.RED}╠══════════════════════════════════════════════════════════════════════════════╣
-{Fore.RED}║{Fore.WHITE}                         BRUTE FORCE PROFESSIONAL SUITE                      {Fore.RED}║
+{Fore.RED}║{Fore.WHITE}                         BRUTE FORCE SUITE                      {Fore.RED}║
 {Fore.RED}║{Fore.GREEN}                    Versão: {self.version} | Codinome: {self.callsign}                    {Fore.RED}║
 {Fore.RED}║{Fore.CYAN}                   Desenvolvido por: {self.author}                        {Fore.RED}║
 {Fore.RED}╚══════════════════════════════════════════════════════════════════════════════╝{Style.RESET_ALL}
